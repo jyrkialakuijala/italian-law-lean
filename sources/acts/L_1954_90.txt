@@ -1,0 +1,6 @@
+# urn:nir:stato:legge:1954-03-31;90
+# Modificazioni alla legge 27 maggio 1949, n. 260, sulle ricorrenze festive.
+# consolidated: eli/id/1954/04/22/054U0090/CONSOLIDATED/20091214; repealed: no
+
+## 3 |  | in force 1954-05-07..
+Art. 3. Le disposizioni dell'art. 5 della legge 27 maggio 1949, n. 260, modificate ed integrate come ai precedenti articoli 1 e 2, si estendono a tutte le ricorrenze festive previste dall'art. 2 della stessa legge, escluse le domeniche ed i periodi di sospensione del lavoro in atto da oltre due settimane, limitatamente ai lavoratori dipendenti da privati datori di lavoro, i quali siano retribuiti non in misura fissa, ma in relazione alle ore di lavoro da essi compiute.

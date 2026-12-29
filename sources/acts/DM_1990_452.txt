@@ -1,0 +1,9 @@
+# urn:nir:ministero.industria.commercio.e.artigianato:decreto:1990-12-21;452
+# Regolamento recante norme di attuazione della legge 3 febbraio 1989, n. 39, sulla disciplina degli agenti di affari in mediazione.
+# consolidated: eli/id/1991/03/05/091G0103/CONSOLIDATED/19911114; repealed: no
+
+## 17 |  | in force 1991-03-20..
+Art. 17. 1. I moduli o formulari indicati nell'art. 5, comma 4, della legge, devono essere chiari, facilmente comprensibili e ispirati ai principi della buona fede contrattuale. Non possono essere utilizzati se non recano gli estremi della iscrizione nel ruolo dell'agente o, nel caso trattasi di societa', del legale o dei legali rappresentanti ovvero del preposto.
+
+## 21 |  | in force 1991-03-20..
+Art. 21. 1. Fatte salve le sanzioni disciplinari, l'agente che si avvale di moduli o formulari per l'esercizio della propria attivita' senza ottemperare al deposito di cui all'art. 5 della legge, e' punito con la sanzione di lire tremilioni. 2. L'agente che si avvale di moduli o formulari diversi da quelli depositati e' punito con la sanzione di lire unmilione.

@@ -1,0 +1,6 @@
+# urn:nir:stato:regio.decreto:1933-12-21;1736
+# Disposizioni sull'assegno bancario, sull'assegno circolare e su alcuni titoli speciali dell'Istituto di emissione, del Banco di Napoli e del Banco di Sicilia. (033U1736)
+# consolidated: eli/id/1933/12/29/033U1736/CONSOLIDATED/20260221; repealed: no
+
+## Dell'assegno bancario, dell'assegno circolare e di alcuni titoli speciali dell'istituto di emissione-art. 84 |  | in force 1934-01-01..
+Art. 84. Il possessore decade dall'azione di regresso, se non presenta il titolo per il pagamento entro trenta giorni dall'emissione. L'azione contro l'emittente si prescrive nel termine di tre anni dall'emissione. La girata a favore dell'emittente estingue l'assegno.

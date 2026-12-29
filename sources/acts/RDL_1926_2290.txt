@@ -1,0 +1,9 @@
+# urn:nir:stato:regio.decreto.legge:1926-07-01;2290
+# Ordinamento dei Magazzini generali. (026U2290)
+# consolidated: eli/id/1927/02/17/026U2290/CONSOLIDATED/20120914; repealed: no
+
+## 13 |  | in force 1927-03-04..
+Art. 13. Le fedi di deposito e le note di pegno sono stampate su carta filigranata e dovranno contenere le indicazioni previste dall'art. 461 del Codice di commercio. Inoltre tanto sulla fede di deposito, quanto sulla nota di pegno, dovra' chiaramente risultare se la merce sia stata periziata a cura dei Magazzini generali. In caso affermativo dovra' essere indicato il nome del perito stimatore e il valore di stima da questo attribuito alla merce. Per la stima delle merci depositate per le quali sia richiesta la emissione della fede di deposito e della nota di pegno, i Magazzini generali sono temiti a servirsi di periti regolarmente inscritti nel ruolo del competente Consiglio provinciale dell'economia e designati anno per anno dal Tribunale del luogo.
+
+## 15 |  | in force 1927-03-04..
+Art. 15. Sotto la responsabilita' degli esercenti i Magazzini generali potranno, nel recinto dei Magazzini stessi, esservi locali separati destinati a magazzini privati. Pero' sulle merci in essi accolte non saranno emesse fedi di deposito e note di pegno. Qualora nei magazzini privati vengano depositate anche merci estere, la loro apertura sara' subordinata al consenso della Dogana.

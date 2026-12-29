@@ -1,0 +1,6 @@
+# urn:nir:stato:legge:2025-12-02;181
+# Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti delle donne e per la tutela delle vittime. (25G00187)
+# consolidated: eli/id/2025/12/02/25G00187/ORIGINAL; repealed: no
+
+## 13 | Disposizioni di coordinamento | in force 2025-12-17..
+Art. 13 Disposizioni di coordinamento 1. In tutti i casi in cui la legge fa riferimento all'articolo 575 del codice penale, il richiamo si intende a tutti gli effetti operato anche all'articolo 577-bis del medesimo codice e tutte le volte in cui la legge fa riferimento all'omicidio il richiamo si intende a tutti gli effetti operato anche al femminicidio. 2. All'articolo 5, comma 3, della legge 5 maggio 2022, n. 53, dopo la lettera a) e' inserita la seguente: «a-bis) femminicidio di cui all'articolo 577-bis del codice penale».

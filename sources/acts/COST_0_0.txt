@@ -1,0 +1,66 @@
+# urn:nir:stato:costituzione
+# COSTITUZIONE DELLA REPUBBLICA ITALIANA
+# consolidated: eli/id/1947/12/27/047U0001/CONSOLIDATED/20231022; repealed: no
+
+## 25 |  | in force 1948-01-01..
+Art. 25. Nessuno puo' essere distolto dal giudice naturale precostituito per legge. Nessuno puo' essere punito se non in forza di una legge che sia entrata in vigore prima del fatto commesso. Nessuno puo' essere sottoposto a misure di sicurezza se non nei casi previsti dalla legge.
+
+## 48 |  | in force 2000-02-04..
+Art. 48. Sono elettori tutti i cittadini, uomini e donne, che hanno raggiunto la maggiore eta'. Il voto e' personale ed eguale, libero e segreto. Il suo esercizio e' dovere civico. ((La legge stabilisce requisiti e modalita' per l'esercizio del diritto di voto dei cittadini residenti all'estero e ne assicura l'effettivita'. A tale fine e' istituita una circoscrizione Estero per l'elezione delle Camere, alla quale sono assegnati seggi nel numero stabilito da norma costituzionale e secondo criteri determinati dalla legge)). Il diritto di voto non puo' essere limitato se non per incapacita' civile o per effetto di sentenza penale irrevocabile o nei casi di indegnita' morale indicati dalla legge.
+
+## 56 |  | in force 2020-11-05..
+Art. 56. La Camera dei deputati e' eletta a suffragio universale e diretto. Il numero dei deputati e' di ((quattrocento)), ((otto)) dei quali eletti nella circoscrizione Estero. ((20)) Sono eleggibili a deputati tutti gli elettori che nel giorno delle elezioni hanno compiuto i venticinque anni di eta'. La ripartizione dei seggi tra le circoscrizioni, fatto salvo il numero dei seggi assegnati alla circoscrizione Estero, si effettua dividendo il numero degli abitanti della Repubblica, quale risulta dall'ultimo censimento generale della popolazione, per ((trecentonovantadue)) e distribuendo i seggi in proporzione alla popolazione di ogni circoscrizione, sulla base dei quozienti interi e dei piu' alti resti. (3) ((20)) ------------- AGGIORNAMENTO (3) La L. costituzionale 9 febbraio 1963, n. 2, ha disposto (con l'art. 5) che la suddetta modifica entra in vigore con la prima convocazione dei comizi elettorali successiva alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica. ------------- AGGIORNAMENTO (20) La L. costituzionale 19 ottobre 2020, n. 1 ha disposto (con l'art. 4, comma 1) che le presenti modifiche si applicano a decorrere dalla data del primo scioglimento o della prima cessazione delle Camere successiva alla data di entrata in vigore della suddetta legge costituzionale e comunque non prima che siano decorsi sessanta giorni dalla predetta data di entrata in vigore.
+
+## 57 |  | in force 2020-11-05..
+Art. 57. Il Senato della Repubblica e' eletto a base regionale, salvi i seggi assegnati alla circoscrizione Estero. Il numero dei senatori elettivi e' di ((duecento)), ((quattro)) dei quali eletti nella circoscrizione Estero. ((20)) Nessuna Regione ((o Provincia autonoma)) puo' avere un numero di senatori inferiore a ((tre)); il Molise ne ha due, la Valle d'Aosta uno. ((20)). ((La ripartizione dei seggi tra le Regioni o le Province autonome, previa applicazione delle disposizioni del precedente comma, si effettua in proporzione alla loro popolazione, quale risulta dall'ultimo censimento generale, sulla base dei quozienti interi e dei piu' alti resti)). ((20)) ------------- AGGIORNAMENTO (3) La L. costituzionale 9 febbraio 1963, n. 2, ha disposto (con l'art. 5) che la suddetta modifica entra in vigore con la prima convocazione dei comizi elettorali successiva alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica. ------------- AGGIORNAMENTO (20) La L. costituzionale 19 ottobre 2020, n. 1 ha disposto (con l'art. 4, comma 1) che le presenti modifiche si applicano a decorrere dalla data del primo scioglimento o della prima cessazione delle Camere successiva alla data di entrata in vigore della suddetta legge costituzionale e comunque non prima che siano decorsi sessanta giorni dalla predetta data di entrata in vigore.
+
+## 58 |  | in force 2021-11-04..
+Art. 58. I senatori sono eletti a suffragio universale e diretto ((...)). Sono eleggibili a senatori gli elettori che hanno compiuto il quarantesimo anno.
+
+## 59 |  | in force 2020-11-05..
+Art. 59. E' senatore di diritto e a vita, salvo rinunzia, chi e' stato Presidente della Repubblica. ((Il Presidente della Repubblica puo' nominare senatori a vita cittadini che hanno illustrato la Patria per altissimi meriti nel campo sociale, scientifico, artistico e letterario. Il numero complessivo dei senatori in carica nominati dal Presidente della Repubblica non puo' in alcun caso essere superiore a cinque)).
+
+## 60 |  | in force 1963-02-27..
+Art. 60. ((La Camera dei deputati e il Senato della Repubblica sono eletti per cinque anni. La durata di ciascuna Camera non puo' essere prorogata se non per legge e soltanto in caso di guerra)). ((3)) ------------- AGGIORNAMENTO (3) La L. costituzionale 9 febbraio 1963, n. 2, ha disposto (con l'art. 5) che la suddetta modifica entra in vigore con la prima convocazione dei comizi elettorali successiva alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica.
+
+## 64 |  | in force 1948-01-01..
+Art. 64. Ciascuna Camera adotta il proprio regolamento a maggioranza assoluta dei suoi componenti. Le sedute sono pubbliche; tuttavia ciascuna delle due Camere e il Parlamento a Camere riunite possono deliberare di adunarsi in seduta segreta. Le deliberazioni di ciascuna Camera e del Parlamento non sono valide se non e' presente la maggioranza dei loro componenti, e se non sono adottate a maggioranza dei presenti, salvo che la Costituzione prescriva una maggioranza speciale. I membri del Governo, anche se non fanno parte delle Camere, hanno diritto, e se richiesti obbligo, di assistere alle sedute. Devono essere sentiti ogni volta che lo richiedono.
+
+## 73 |  | in force 1948-01-01..
+Art. 73. Le leggi sono promulgate dal Presidente della Repubblica entro un mese dall'approvazione. Se le Camere, ciascuna a maggioranza assoluta dei propri componenti, ne dichiarano l'urgenza, la legge e' promulgata nel termine da essa stabilito. Le leggi sono pubblicate subito dopo la promulgazione ed entrano in vigore il quindicesimo giorno successivo alla loro pubblicazione, salvo che le leggi stesse stabiliscano un termine diverso.
+
+## 75 |  | in force 1948-01-01..
+Art. 75. E' indetto referendum popolare per deliberare la abrogazione, totale o parziale, di una legge o di un atto avente valore di legge, quando lo richiedono cinquecentomila elettori o cinque Consigli regionali. Non e' ammesso il referendum per le leggi tributarie e di bilancio, di amnistia e di indulto, di autorizzazione a ratificare trattati internazionali. Hanno diritto di partecipare al referendum tutti i cittadini chiamati ad eleggere la Camera dei deputati. La proposta soggetta a referendum e' approvata se ha partecipato alla votazione la maggioranza degli aventi diritto, e se e' raggiunta la maggioranza dei voti validamente espressi. La legge determina le modalita' di attuazione del referendum.
+
+## 77 |  | in force 1948-01-01..
+Art. 77. Il Governo non puo', senza delegazione delle Camere, emanare decreti che abbiano valore di legge ordinaria. Quando, in casi straordinari di necessita' e d'urgenza, il Governo adotta, sotto la sua responsabilita', provvedimenti provvisori con forza di legge, deve il giorno stesso presentarli per la conversione alle Camere che, anche se sciolte, sono appositamente convocate e si riuniscono entro cinque giorni. I decreti perdono efficacia sin dall'inizio, se non sono convertiti in legge entro sessanta giorni dalla loro pubblicazione. Le Camere possono tuttavia regolare con legge i rapporti giuridici sorti sulla base dei decreti non convertiti.
+
+## 79 |  | in force 1992-03-24..
+Art. 79. ((L'amnistia e l'indulto sono concessi con legge deliberata a maggioranza dei due terzi dei componenti di ciascuna Camera, in ogni suo articolo e nella votazione finale. La legge che concede l'amnistia o l'indulto stabilisce il termine per la loro applicazione. In ogni caso l'amnistia e l'indulto non possono applicarsi ai reati commessi successivamente alla presentazione del disegno di legge)).
+
+## 81 |  | in force 2012-05-08..
+Art. 81. ((Lo Stato assicura l'equilibrio tra le entrate e le spese del proprio bilancio, tenendo conto delle fasi avverse e delle fasi favorevoli del ciclo economico. Il ricorso all'indebitamento e' consentito solo al fine di considerare gli effetti del ciclo economico e, previa autorizzazione delle Camere adottata a maggioranza assoluta dei rispettivi componenti, al verificarsi di eventi eccezionali. Ogni legge che importi nuovi o maggiori oneri provvede ai mezzi per farvi fronte. Le Camere ogni anno approvano con legge il bilancio e il rendiconto consuntivo presentati dal Governo. L'esercizio provvisorio del bilancio non puo' essere concesso se non per legge e per periodi non superiori complessivamente a quattro mesi. Il contenuto della legge di bilancio, le norme fondamentali e i criteri volti ad assicurare l'equilibrio tra le entrate e le spese dei bilanci e la sostenibilita' del debito del complesso delle pubbliche amministrazioni sono stabiliti con legge approvata a maggioranza assoluta dei componenti di ciascuna Camera, nel rispetto dei principi definiti con legge costituzionale)). ((19)) ------------- AGGIORNAMENTO (19) La L. costituzionale 20 aprile 2012, n. 1 ha disposto (con l'art. 6, comma 1) che le suddette modifiche si applicano a decorrere dall'esercizio finanziario relativo all'anno 2014.
+
+## 83 |  | in force 1948-01-01..
+Art. 83. Il Presidente della Repubblica e' eletto dal Parlamento in seduta comune dei suoi membri. All'elezione partecipano tre delegati per ogni Regione eletti dal Consiglio regionale in modo che sia assicurata la rappresentanza delle minoranze. La Valle d'Aosta ha un solo delegato. L'elezione del Presidente della Repubblica ha luogo per scrutinio segreto a maggioranza di due terzi della assemblea. Dopo il terzo scrutinio e' sufficiente la maggioranza assoluta.
+
+## 84 |  | in force 1948-01-01..
+Art. 84. Puo' essere eletto Presidente della Repubblica ogni cittadino che abbia compiuto cinquanta anni d'eta' e goda dei diritti civili e politici. L'ufficio di Presidente della Repubblica e' incompatibile con qualsiasi altra carica. L'assegno e la dotazione del Presidente sono determinati per legge.
+
+## 85 |  | in force 1948-01-01..
+Art. 85. Il Presidente della Repubblica e' eletto per sette anni. Trenta giorni prima che scada il termine, il Presidente della Camera dei deputati convoca in seduta comune il Parlamento e i delegati regionali, per eleggere il nuovo Presidente della Repubblica. Se le Camere sono sciolte, o manca meno di tre mesi alla loro cessazione, la elezione ha luogo entro quindici giorni dalla riunione delle Camere nuove. Nel frattempo sono prorogati i poteri del Presidente in carica.
+
+## 88 |  | in force 1991-11-23..
+Art. 88. Il Presidente della Repubblica puo', sentiti i loro Presidenti, sciogliere le Camere o anche una sola di esse. ((Non puo' esercitare tale facolta' negli ultimi sei mesi del suo mandato, salvo che essi coincidano in tutto o in parte con gli ultimi sei mesi della legislatura)).
+
+## 94 |  | in force 1948-01-01..
+Art. 94. Il Governo deve avere la fiducia delle due Camere. Ciascuna Camera accorda o revoca la fiducia mediante mozione motivata e votata per appello nominale. Entro dieci giorni dalla sua formazione il Governo si presenta alle Camere per ottenerne la fiducia. Il voto contrario di una o d'entrambe le Camere su una proposta del Governo non importa obbligo di dimissioni. La mozione di sfiducia deve essere firmata da almeno un decimo dei componenti della Camera e non puo' essere messa in discussione prima di tre giorni dalla sua presentazione.
+
+## 136 |  | in force 1948-01-01..
+Art. 136. Quando la Corte dichiara l'illegittimita' costituzionale di una norma di legge o di atto avente forza di legge, la norma cessa di avere efficacia dal giorno successivo alla pubblicazione della decisione. La decisione della Corte e' pubblicata e comunicata alle Camere ed ai Consigli regionali interessati, affinche', ove lo ritengano necessario, provvedano nelle forme costituzionali.
+
+## 138 |  | in force 1948-01-01..
+Art. 138. Le leggi di revisione della Costituzione e le altre leggi costituzionali sono adottate da ciascuna Camera con due successive deliberazioni ad intervallo non minore di tre mesi, e sono approvate a maggioranza assoluta dei componenti di ciascuna Camera nella seconda votazione. Le leggi stesse sono sottoposte a referendum popolare quando, entro tre mesi dalla loro pubblicazione, ne facciano domanda un quinto dei membri di una Camera o cinquecentomila elettori o cinque Consigli regionali. La legge sottoposta a referendum non e' promulgata, se non e' approvata dalla maggioranza dei voti validi. Non si fa luogo a referendum se la legge e' stata approvata nella seconda votazione da ciascuna delle Camere a maggioranza di due terzi dei suoi componenti.
+
+## 139 |  | in force 1948-01-01..
+Art. 139. La forma repubblicana non puo' essere oggetto di revisione costituzionale.

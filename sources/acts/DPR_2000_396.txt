@@ -1,0 +1,6 @@
+# urn:nir:stato:decreto.del.presidente.della.repubblica:2000-11-03;396
+# Regolamento per la revisione e la semplificazione dell'ordinamento dello stato civile, a norma dell'articolo 2, comma 12, della legge 15 maggio 1997, n. 127.
+# consolidated: eli/id/2000/12/30/000G0442/CONSOLIDATED/20251218; repealed: no
+
+## 57 | Celebrazione del matrimonio | in force 2001-03-30..
+Art. 57 (Celebrazione del matrimonio) 1. Trascorsi i tre giorni successivi alla pubblicazione di cui all'articolo 99 del codice civile senza che sia stata fatta alcuna opposizione, l'ufficiale dello stato civile puo' procedere alla celebrazione del matrimonio. 2. Fra i documenti registrati di seguito all'atto di matrimonio, l'ufficiale dello stato civile, che procede alla celebrazione o che richiede per questa altro ufficiale, inserisce negli archivi di cui all'articolo 10 anche i certificati attestanti che la pubblicazione e' stata eseguita e che non e' stata notificata alcuna opposizione.

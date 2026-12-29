@@ -1,0 +1,6 @@
+# urn:nir:stato:legge:1983-05-04;184
+# ((Diritto del minore ad una famiglia)).
+# consolidated: eli/id/1983/05/17/083U0184/CONSOLIDATED/20260411; repealed: no
+
+## 77 |  | in force 1983-06-01..
+ART. 77. Gli articoli da 404 a 413 del codice civile sono abrogati. Per le affiliazioni gia' pronunciate alla data di entrata in vigore della presente legge si applicano i divieti e le autorizzazioni di cui all'articolo 87 del codice civile.

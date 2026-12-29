@@ -1,0 +1,57 @@
+# urn:nir:stato:legge:1995-05-31;218
+# Riforma del sistema italiano di diritto internazionale privato.
+# consolidated: eli/id/1995/06/03/095G0256/CONSOLIDATED/20230101; repealed: no
+
+## 2 | Convenzioni internazionali | in force 1995-09-01..
+Art. 2. (Convenzioni internazionali) 1. Le disposizioni della presente legge non pregiudicano l'applicazione delle convenzioni internazionali in vigore per l'Italia. 2. Nell'interpretazione di tali convenzioni si terra' conto del loro carattere internazionale e dell'esigenza della loro applicazione uniforme.
+
+## 3 | Ambito della giurisdizione | in force 1995-09-01..
+Art. 3. (Ambito della giurisdizione) 1. La giurisdizione italiana sussiste quando il convenuto e' domiciliato o residente in Italia o vi ha un rappresentante che sia autorizzato a stare in giudizio a norma dell'articolo 77 del codice di procedura civile e negli altri casi in cui e' prevista dalla legge. 2. La giurisdizione sussiste inoltre in base ai criteri stabiliti dalle sezioni 2, 3 e 4 del titolo II della Convenzione concernente la competenza giurisdizionale e l'esecuzione delle decisioni in materia civile e commerciale e protocollo, firmati a Bruxelles il 27 settembre 1968, resi esecutivi con la legge 21 giugno 1971, n. 804, e successive modificazioni in vigore per l'Italia, anche allorche' il convenuto non sia domiciliato nel territorio di uno Stato contraente, quando si tratti di una delle materie comprese nel campo di applicazione della Convenzione. Rispetto alle altre materie la giurisdizione sussiste anche in base ai criteri stabiliti per la competenza per territorio.
+
+## 4 | Accettazione e deroga della giurisdizione | in force 1995-09-01..
+Art. 4. (Accettazione e deroga della giurisdizione) 1. Quando non vi sia giurisdizione in base all'articolo 3, essa nondimeno sussiste se le parti l'abbiano convenzionalmente accettata e tale accettazione sia provata per iscritto, ovvero il convenuto compaia nel processo senza eccepire il difetto di giurisdizione nel primo atto difensivo. 2. La giurisdizione italiana puo' essere convenzionalmente derogata a favore di un giudice straniero o di un arbitrato estero se la deroga e' provata per iscritto e la causa verte su diritti disponibili. 3. La deroga e' inefficace se il giudice o gli arbitri incaricati declinano la giurisdizione o comunque non possono conoscere della causa.
+
+## 5 | Azioni reali relative ad immobili siti all'estero | in force 1995-09-01..
+Art. 5. (Azioni reali relative ad immobili siti all'estero) 1. La giurisdizione italiana non sussiste rispetto ad azioni reali aventi ad oggetto beni immobili situati all'estero.
+
+## 7 | Pendenza di un processo straniero | in force 1995-09-01..
+Art. 7. (Pendenza di un processo straniero) 1. Quando, nel corso del giudizio, sia eccepita la previa pendenza tra le stesse parti di domanda avente il medesimo oggetto e il medesimo titolo dinanzi a un giudice straniero, il giudice italiano, se ritiene che il provvedimento straniero possa produrre effetto per l'ordinamento italiano, sospende il giudizio. Se il giudice straniero declina la propria giurisdizione o se il provvedimento straniero non e' riconosciuto nell'ordinamento italiano, il giudizio in Italia prosegue, previa riassunzione ad istanza della parte interessata. 2. La pendenza della causa innanzi al giudice straniero si determina secondo la legge dello Stato in cui il processo si svolge. 3. Nel caso di pregiudizialita' di una causa straniera, il giudice italiano puo' sospendere il processo se ritiene che il provvedimento straniero possa produrre effetti per l'ordinamento italiano.
+
+## 8 | Momento determinante della giurisdizione | in force 1995-09-01..
+Art. 8. (Momento determinante della giurisdizione) 1. Per la determinazione della giurisdizione italiana si applica l'articolo 5 del codice di procedura civile. Tuttavia la giurisdizione sussiste se i fatti e le norme che la determinano sopravvengono nel corso del processo.
+
+## 10 | Materia cautelare | in force 1995-09-01..
+Art. 10. (Materia cautelare) 1. In materia cautelare, la giurisdizione italiana sussiste quando il provvedimento deve essere eseguito in Italia o quando il giudice italiano ha giurisdizione nel merito.
+
+## 11 | Rilevabilita' del difetto di giurisdizione | in force 1995-09-01..
+Art. 11. (Rilevabilita' del difetto di giurisdizione) 1. Il difetto di giurisdizione puo' essere rilevato, in qualunque stato e grado del processo, soltanto dal convenuto costituito che non abbia espressamente o tacitamente accettato la giurisdizione italiana. E' rilevato dal giudice d'ufficio, sempre in qualunque stato e grado del processo, se il convenuto e' contumace, se ricorre l'ipotesi di cui all'articolo 5, ovvero se la giurisdizione italiana e' esclusa per effetto di una norma internazionale.
+
+## 16 | Ordine pubblico | in force 1995-09-01..
+Art. 16. (Ordine pubblico) 1. La legge straniera non e' applicata se i suoi effetti sono contrari all'ordine pubblico. 2. In tal caso si applica la legge richiamata mediante altri criteri di collegamento eventualmente previsti per la medesima ipotesi normativa. In mancanza si applica la legge italiana.
+
+## 17 | Norme di applicazione necessaria | in force 1995-09-01..
+Art. 17. (Norme di applicazione necessaria) 1. E' fatta salva la prevalenza sulle disposizioni che seguono delle norme italiane che, in considerazione del loro oggetto e del loro scopo, debbono essere applicate nonostante il richiamo alla legge straniera.
+
+## 30 bis | Contratti di convivenza | in force 2016-06-05..
+Art. 30-bis. (( (Contratti di convivenza). )) ((1. Ai contratti di convivenza si applica la legge nazionale comune dei contraenti. Ai contraenti di diversa cittadinanza si applica la legge del luogo in cui la convivenza e' prevalentemente localizzata. 2. Sono fatte salve le norme nazionali, europee ed internazionali che regolano il caso di cittadinanza plurima)).
+
+## 57 | Obbligazioni contrattuali | in force 1995-09-01..
+Art. 57. (Obbligazioni contrattuali) 1. Le obbligazioni contrattuali sono in ogni caso regolate dalla Convenzione di Roma del 19 giugno 1980 sulla legge applicabile alle obbligazioni contrattuali, resa esecutiva con la legge 18 dicembre 1984, n. 975, senza pregiudizio delle altre convenzioni internazionali, in quanto applicabili.
+
+## 58 | Promessa unilaterale | in force 1995-09-01..
+Art. 58. (Promessa unilaterale) 1. La promessa unilaterale e' regolata dalla legge dello Stato in cui viene manifestata.
+
+## 59 | Titoli di credito | in force 1995-09-01..
+Art. 59. (Titoli di credito) 1. La cambiale, il vaglia cambiario e l'assegno sono in ogni caso regolati dalle disposizioni contenute nelle Convenzioni di Ginevra del 7 giugno 1930, sui conflitti di legge in materia di cambiale e di vaglia cambiario, di cui al regio decreto-legge 25 agosto 1932, n. 1130, convertito dalla legge 22 dicembre 1932, n. 1946, e del 19 marzo 1931, sui conflitti di legge in materia di assegni bancari, di cui al regio decreto-legge 24 agosto 1933, n. 1077, convertito dalla legge 4 gennaio 1934, n. 61. 2. Tali disposizioni si applicano anche alle obbligazioni assunte fuori dei territori degli Stati contraenti o allorche' esse designino la legge di uno Stato non contraente. 3. Gli altri titoli di credito sono regolati dalla legge dello Stato in cui il titolo e' stato emesso. Tuttavia le obbligazioni di- verse da quella principale sono regolate dalla legge dello Stato in cui ciascuna e' stata assunta.
+
+## 60 | Rappresentanza volontaria | in force 1995-09-01..
+Art. 60. (Rappresentanza volontaria) 1. La rappresentanza volontaria e' regolata dalla legge dello Stato in cui il rappresentante ha la propria sede d'affari sempre che egli agisca a titolo professionale e che tale sede sia conosciuta o conoscibile dal terzo. In assenza di tali condizioni si applica la legge dello Stato in cui il rappresentante esercita in via principale i suoi poteri nel caso concreto. 2. L'atto di conferimento dei poteri di rappresentanza e' valido, quanto alla forma, se considerato tale dalla legge che ne regola la sostanza oppure dalla legge dello Stato in cui e' posto in essere.
+
+## 61 | Obbligazioni nascenti dalla legge | in force 1995-09-01..
+Art. 61. (Obbligazioni nascenti dalla legge) 1. La gestione di affari altrui, l'arricchimento senza causa, il pagamento dell'indebito e le altre obbligazioni legali, non diversamente regolate dalla presente legge, sono sottoposti alla legge dello Stato in cui si e' verificato il fatto da cui deriva l'obbligazione.
+
+## 62 | Responsabilita' per fatto illecito | in force 1995-09-01..
+Art. 62. (Responsabilita' per fatto illecito) 1. La responsabilita' per fatto illecito e' regolata dalla legge dello Stato in cui si e' verificato l'evento. Tuttavia il danneggiato puo' chiedere l'applicazione della legge dello Stato in cui si e' verificato il fatto che ha causato il danno. 2. Qualora il fatto illecito coinvolga soltanto cittadini di un medesimo Stato in esso residenti, si applica la legge di tale Stato.
+
+## 63 | Responsabilita' extracontrattuale per danno da prodotto | in force 1995-09-01..
+Art. 63. (Responsabilita' extracontrattuale per danno da prodotto) 1. La responsabilita' per danno da prodotto e' regolata, a scelta del danneggiato, dalla legge dello Stato in cui si trova il domicilio o l'amministrazione del produttore, oppure da quella dello Stato in cui il prodotto e' stato acquistato, a meno che il produttore provi che il prodotto vi e' stato immesso in commercio senza il suo consenso.

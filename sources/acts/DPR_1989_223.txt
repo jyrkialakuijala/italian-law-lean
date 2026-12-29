@@ -1,0 +1,9 @@
+# urn:nir:stato:decreto.del.presidente.della.repubblica:1989-05-30;223
+# Approvazione del nuovo regolamento anagrafico della popolazione residente.
+# consolidated: eli/id/1989/06/08/089G0287/CONSOLIDATED/20200915; repealed: no
+
+## Regolamento - art. 4 | Famiglia anagrafica | in force 2017-02-11..
+Art. 4. Famiglia anagrafica 1. Agli effetti anagrafici per famiglia si intende un insieme di persone legate da vincoli di matrimonio, ((unione civile,)) parentela, affinita', adozione, tutela o da vincoli affettivi, coabitanti ed aventi dimora abituale nello stesso comune. 2. Una famiglia anagrafica puo' essere costituita da una sola persona.
+
+## Regolamento - art. 5 | Convivenza anagrafica | in force 1989-06-23..
+Art. 5. Convivenza anagrafica 1. Agli effetti anagrafici per convivenza s'intende un insieme di persone normalmente coabitanti per motivi religiosi, di cura, di assistenza, militari, di pena e simili, aventi dimora abituale nello stesso comune. 2. Le persone addette alla convivenza per ragioni di impiego o di lavoro, se vi convivono abitualmente, sono considerate membri della convivenza, purche' non costituiscano famiglie a se stanti. 3. Le persone ospitate anche abitualmente in alberghi, locande, pensioni e simili non costituiscono convivenza anagrafica.

@@ -1,0 +1,6 @@
+# urn:nir:stato:legge:1985-05-13;190
+# Riconoscimento giuridico dei quadri intermedi.
+# consolidated: eli/id/1985/05/17/085U0190/CONSOLIDATED/20150625; repealed: no
+
+## 2 |  | in force 1985-06-01..
+Art. 2. 1. La categoria dei quadri e' costituita dai prestatori di lavoro subordinato che, pur non appartenendo alla categoria dei dirigenti, svolgano funzioni con carattere continuativo di rilevante importanza ai fini dello sviluppo e dell'attuazione degli obiettivi dell'impresa. 2. I requisiti di appartenenza alla categoria dei quadri sono stabiliti dalla contrattazione collettiva nazionale o aziendale in relazione a ciascun ramo di produzione e alla particolare struttura organizzativa dell'impresa. 3. Salvo diversa espressa disposizione, ai lavoratori di cui al comma 1 si applicano le norme riguardanti la categoria degli impiegati.

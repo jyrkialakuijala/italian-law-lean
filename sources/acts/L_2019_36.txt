@@ -1,0 +1,6 @@
+# urn:nir:stato:legge:2019-04-26;36
+# Modifiche al codice penale e altre disposizioni in materia di legittima difesa. (19G00042)
+# consolidated: eli/id/2019/05/03/19G00042/ORIGINAL; repealed: no
+
+## 6 | Modifiche all'articolo 628 del codice penale | in force 2019-05-18..
+Art. 6 Modifiche all'articolo 628 del codice penale 1. All'articolo 628 del codice penale sono apportate le seguenti modificazioni: a) al primo comma, la parola: «quattro» e' sostituita dalla seguente: «cinque»; b) al terzo comma, alinea, la parola: «cinque» e' sostituita dalla seguente: «sei» e le parole: «da euro 1.290 a euro 3.098» sono sostituite dalle seguenti: «da euro 2.000 a euro 4.000»; c) al quarto comma, la parola: «sei» e' sostituita dalla seguente: «sette» e le parole: «da euro 1.538 a euro 3.098» sono sostituite dalle seguenti: «da euro 2.500 a euro 4.000».

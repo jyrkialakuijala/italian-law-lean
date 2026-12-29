@@ -1,0 +1,11 @@
+name = "italian-law"
+version = "0.1.0"
+defaultTargets = ["ItalianLaw", "italian-law"]
+
+[[lean_lib]]
+name = "ItalianLaw"
+globs = ["ItalianLaw.*"]
+
+[[lean_exe]]
+name = "italian-law"
+root = "Main"
